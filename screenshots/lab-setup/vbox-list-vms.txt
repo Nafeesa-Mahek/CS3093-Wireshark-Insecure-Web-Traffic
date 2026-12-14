@@ -1,0 +1,6 @@
+﻿"Metasploitable2" {2891cc93-0e19-479c-bd46-36a1f614d55b}
+"kali-linux-2026.3-virtualbox-amd64" {2d792251-94c7-41f0-95e5-5ebf008983b2}
+
+Running:
+"Metasploitable2" {2891cc93-0e19-479c-bd46-36a1f614d55b}
+"kali-linux-2026.3-virtualbox-amd64" {2d792251-94c7-41f0-95e5-5ebf008983b2}
